@@ -5,10 +5,12 @@
 
 #### Standard Adjustments
 
+- settings for following are in the tournament up front menu
+
 - Special award: POINTS
 - Extra Ball: POINTS
 - Free Play: ON
-- Game Restart: NO
-- Tournament: PAPA
+- Tournament: ON
+
 
 Source: [WA Pinball Machine Notes](http://wapinball.net/setups/)
