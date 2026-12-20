@@ -14,4 +14,6 @@ The mystery award is random and is significant enough in many situations to caus
 - Verify coin door ball save or no flipper disable when coin door opened.
 - Verify lighting flippers are installed
 
+
+
 Source: [PAPA/ReplayFX Competition Notes](https://replayfoundation.org/papa/learning-center/director-guide/game-notes/#GameNotes) and [WA Pinball Machine Notes](http://wapinball.net/setups/)
